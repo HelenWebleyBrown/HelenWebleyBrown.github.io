@@ -31,8 +31,8 @@ Although my research focuses on the US, I was born and raised in London, England
 
 In between leaving MIT and (re)starting my doctoral training at Stanford, I was a Research Officer at LSE's [Phelan United States Centre](https://www.lse.ac.uk/united-states) and a Research Assistant at the [Oxford Internet Institute](https://www.oii.ox.ac.uk/).
 
-<meta name="description" content="Helen Webley-Brown is a first-year sociology PhD student at Stanford studying surveillance tech, local politics, and racial inequality." />
+<meta name="description" content="Helen Webley-Brown is a second-year sociology PhD student at Stanford studying surveillance tech, local politics, and racial inequality." />
 
 <meta name="google-site-verification" content="awhCG90OuinCNn1cCOCudHdqQGQzZ92Y5B0rHoeilgM" />
 
-<meta property="og:description" content="Helen Webley-Brown is a first-year sociology PhD student at Stanford studying surveillance tech, local politics, and racial inequality." />
+<meta property="og:description" content="Helen Webley-Brown is a second-year sociology PhD student at Stanford studying surveillance tech, local politics, and racial inequality." />
