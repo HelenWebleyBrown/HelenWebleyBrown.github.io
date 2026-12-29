@@ -22,7 +22,7 @@ website:
   google-site-verification: "awhCG90OuinCNn1cCOCudHdqQGQzZ92Y5B0rHoeilgM"
 ---
 
-Hello, my name is Helen Webley-Brown. I am a second-year sociology PhD student and CCSRE Emerging Scholar at Stanford University.
+Hello, my name is Helen Webley-Brown and I am a second-year Sociology PhD student at Stanford University with a PhD minor in Management Science and Engineering (MS&E).
 
 You can learn about my academic journey on the [about](about.qmd) page and [teaching](teaching.qmd) page. 
 
