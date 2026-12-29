@@ -15,7 +15,8 @@ engine: knitr
 
 ## Publications
 
-**Webley-Brown, H** and Sukin, L. (2026). [Divisions at Home, Broken Promises Abroad? How Domestic Politics Shapes the United States' Nuclear Credibility](https://academic.oup.com/isq/article/70/2/sqag023/8651051). International Studies Quarterly.
+**Webley-Brown, H** and Sukin, L. (2026). [Divisions at Home, Broken Promises Abroad? How Domestic Politics Shapes the United States' Nuclear Credibility](https://academic.oup.com/isq/article/70/2/sqag023/8651051). International Studies Quarterly. <a href="papers/divisions-at-home.pdf" target="_blank" rel="noopener noreferrer" class="bi-file-earmark-pdf-fill btn btn-danger" role="button"> pdf</a> <a href="https://foreignpolicy.com/2026/04/23/trump-democrats-republicans-credibility-prestige-partisanship/" target="_blank" rel="noopener noreferrer" class="bi-bank btn btn-success" role="button"> Op-Ed</a>
+
 <details>
   <summary><i class="bi bi-lightning"></i>&nbsp;<strong>Abstract</strong> (click to expand)</summary>
   <div markdown="1"
@@ -39,11 +40,7 @@ domain, which could persist even when party control changes.
   </div>
 </details>
 
-Gupta, A., Wu, V., **Webley-Brown, H**., King, J., Ho, D. (2023). [The Privacy-Bias Tradeoff: Data Minimization and Racial Disparity Assessments in U.S. Government](https://dl.acm.org/doi/10.1145/3593013.3594015). In Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency (FAccT '23).
-
-<a href="papers/privacy-bias-tradeoff.pdf" target="_blank" rel="noopener noreferrer" class="bi-file-earmark-pdf-fill btn btn-danger" role="button"> pdf</a>
-<a href="https://hai.stanford.edu/policy/policy-brief-privacy-bias-trade" target="_blank" rel="noopener noreferrer" class="bi-bank btn btn-success" role="button"> Policy Brief</a>
-<a href="papers/upturn-omb_testimony-HSGAC.pdf" target="_blank" rel="noopener noreferrer" class="bi-geo-alt btn btn-primary" role="button"> In The Wild </a>
+Gupta, A., Wu, V., **Webley-Brown, H**., King, J., Ho, D. (2023). [The Privacy-Bias Tradeoff: Data Minimization and Racial Disparity Assessments in U.S. Government](https://dl.acm.org/doi/10.1145/3593013.3594015). In Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency (FAccT '23). <a href="papers/privacy-bias-tradeoff.pdf" target="_blank" rel="noopener noreferrer" class="bi-file-earmark-pdf-fill btn btn-danger" role="button"> pdf</a> <a href="https://hai.stanford.edu/policy/policy-brief-privacy-bias-trade" target="_blank" rel="noopener noreferrer" class="bi-bank btn btn-success" role="button"> Policy Brief</a>
 
 <details>
   <summary><i class="bi bi-lightning"></i>&nbsp;<strong>Abstract</strong> (click to expand)</summary>
@@ -78,21 +75,13 @@ Why Watch The Watchers? Frame Utilization In Community Control Over Police Surve
 
 ## Research Reports
 
-__Webley-Brown, H.__, Sipek, A., Buoymaster, K., Shivalkar, J., Owen, W., Manis, E. (2022). [ShotSpotter and the Misfires of Gunshot Detection Technology](https://www.stopspying.org/shotspotter). Surveillance Technology Oversight Project.
-
-<a href="papers/shotspotter.pdf" target="_blank" rel="noopener noreferrer" class="bi-file-earmark-pdf-fill btn btn-danger" role="button"> pdf</a>
-<a href="papers/epic-doj.pdf" target="_blank" rel="noopener noreferrer" class="bi-geo-alt btn btn-primary" role="button"> In The Wild </a>
+__Webley-Brown, H.__, Sipek, A., Buoymaster, K., Shivalkar, J., Owen, W., Manis, E. (2022). [ShotSpotter and the Misfires of Gunshot Detection Technology](https://www.stopspying.org/shotspotter). Surveillance Technology Oversight Project. <a href="papers/shotspotter.pdf" target="_blank" rel="noopener noreferrer" class="bi-file-earmark-pdf-fill btn btn-danger" role="button"> pdf</a>
 
 <hr>
 
- Loshkajian, N., Van Doran, S., Melendi, J., Saran, S., __Webley-Brown, H.__, Manis, E. (2022). [Privatizing The Surveillance State: How Police Foundations Undermine Rule of Law](https://www.stopspying.org/privatizing-surveillance-state). Surveillance Technology Oversight Project.
-
-<a href="papers/privatizing-surveillance-state.pdf" target="_blank" rel="noopener noreferrer" class="bi-file-earmark-pdf-fill btn btn-danger" role="button"> pdf</a>
+ Loshkajian, N., Van Doran, S., Melendi, J., Saran, S., __Webley-Brown, H.__, Manis, E. (2022). [Privatizing The Surveillance State: How Police Foundations Undermine Rule of Law](https://www.stopspying.org/privatizing-surveillance-state). Surveillance Technology Oversight Project. <a href="papers/privatizing-surveillance-state.pdf" target="_blank" rel="noopener noreferrer" class="bi-file-earmark-pdf-fill btn btn-danger" role="button"> pdf</a>
 
 <hr>
 
-__Webley-Brown, H__. (2021). False Freedom: Exploring Clients’ Pretrial Experiences on Electronic Monitors. The Bail Project.
-
-<a href="papers/false-freedom.pdf" target="_blank" rel="noopener noreferrer" class="bi-file-earmark-pdf-fill btn btn-danger" role="button"> pdf</a>
-<a href="papers/san-fran-em.pdf" target="_blank" rel="noopener noreferrer" class="bi-geo-alt btn btn-primary" role="button"> In The Wild </a>
+__Webley-Brown, H__. (2021). False Freedom: Exploring Clients’ Pretrial Experiences on Electronic Monitors. The Bail Project. <a href="papers/false-freedom.pdf" target="_blank" rel="noopener noreferrer" class="bi-file-earmark-pdf-fill btn btn-danger" role="button"> pdf</a>
 
